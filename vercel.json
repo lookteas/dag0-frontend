@@ -1,0 +1,19 @@
+{
+  "redirects": [
+    {
+      "source": "/community",
+      "destination": "https://community.dag0.xyz",
+      "permanent": true
+    },
+    {
+      "source": "/discord",
+      "destination": "https://discord.gg/dag0",
+      "permanent": true
+    },
+    {
+      "source": "/github",
+      "destination": "https://github.com/dag0-edu",
+      "permanent": true
+    }
+  ]
+}

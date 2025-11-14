@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@layer components {
+  .btn-primary {
+    @apply bg-dag-green text-black font-semibold px-6 py-3 rounded-lg hover:scale-105 transition-transform duration-200;
+  }
+  
+  .btn-secondary {
+    @apply border-2 border-dag-blue text-dag-blue font-semibold px-6 py-3 rounded-lg hover:bg-dag-blue hover:text-black transition-all duration-200;
+  }
+  
+  .card {
+    @apply bg-dag-black border border-gray-800 rounded-xl p-6 hover:border-dag-blue transition-colors duration-200;
+  }
+}
+
+/* Add padding to account for fixed navigation */
+body {
+  padding-top: 80px; /* Height of the navigation bar */
+}
+
+/* Navigation backdrop */
+nav {
+  backdrop-filter: blur(12px);
+}
+
+/* Custom animations */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.8s ease-out forwards;
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.8s ease-out forwards;
+}
+
+/* Scroll animations */
+@media (prefers-reduced-motion: no-preference) {
+  .scroll-animate {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+  }
+  
+  .scroll-animate.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
