@@ -2,6 +2,10 @@
 
 A Next.js 14 application for the dag0 project, built with React 18, TypeScript, and Tailwind CSS. The site features a centered navigation with a right-aligned language switcher and login area, smooth CSS animations, a dynamic starry background, and bilingual support (English/中文) across all major sections.
 
+
+
+![](./images/1.jpg)
+
 ## Tech Stack
 - Next.js `14.2.0` (App Router)
 - React `18`
@@ -19,7 +23,9 @@ A Next.js 14 application for the dag0 project, built with React 18, TypeScript, 
 - CSS-based fade/scroll animations (no Framer Motion usage in components)
 - Responsive layout with Tailwind
 
-## Getting Started
+
+
+## ![](./images/2.jpg)Getting Started
 - Prerequisites: Node `>=18`, npm
 - Install dependencies: `npm install`
 - Development server: `npm run dev` (opens on `http://localhost:3000`, auto-fallback ports)
